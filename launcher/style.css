@@ -1,0 +1,32 @@
+*{box-sizing:border-box}body{margin:0;background:#090d1b;color:white;font-family:"Segoe UI",Arial,sans-serif;display:grid;place-items:center;min-height:100vh}
+main{width:100vw;height:56.25vw;background:url(dusk.svg) center/100% 100%;position:relative;padding:2.5vw 5.5vw;--gold:#ffdb9e}
+header,nav,aside,strong,button,.row,h2{display:flex;align-items:center}
+header{justify-content:space-between}strong{font-size:2.35vw;letter-spacing:-.08vw;font-weight:600}svg{width:2vw;height:2vw;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+strong svg{width:3vw;height:3vw;margin-right:.6vw;stroke:none}
+button{border:0;font:inherit;color:inherit;background:none;cursor:pointer;justify-content:center;border-radius:1vw;padding:0;transition:transform .12s}
+nav{position:absolute;left:50%;transform:translateX(-50%);gap:1vw}nav button,aside button{font-size:1.55vw;height:3.6vw;padding:0 1.3vw;color:#eee8ff;font-weight:500}
+nav .active{color:white;border-bottom:.23vw solid var(--gold);border-radius:0}
+aside{gap:.8vw}aside button{width:3.6vw;padding:0}
+button:focus{outline:.26vw solid white;outline-offset:.28vw;transform:scale(1.035)}button:hover{box-shadow:inset 0 0 0 .18vw white}
+section{position:absolute;top:12vw}time{display:block;font:300 8vw/1.08 "Segoe UI Light","Segoe UI",sans-serif;letter-spacing:-.32vw;font-variant-numeric:tabular-nums}
+#date{font-size:1.85vw;margin:.55vw 0 0 .35vw}
+article{position:absolute;top:28vw;width:89vw}
+h2{font-size:1.82vw;margin:0 0 1.45vw;font-weight:600;justify-content:space-between}
+.row{gap:1.4vw;margin-bottom:2.45vw}
+.row button{width:0;flex:1;height:8.35vw;background:#21263e;font-size:1.52vw;gap:.8vw;font-weight:500}
+.row .quick{height:5.25vw;background:#20243a}
+.quick svg{color:#d7d8f4}
+.row .youtube{background:#fff;color:#101010;font:bold 2.1vw Arial;letter-spacing:-.13vw;gap:.38vw}
+.youtube b{font:1.2vw/2.1vw Arial;background:red;color:white;border-radius:.55vw;width:3.1vw;letter-spacing:0}
+.row .netflix{background:#100f13;color:#ff1529;font:900 2.85vw Arial;letter-spacing:-.09vw}.netflix span{transform:scaleX(.69)}
+.row .wetv{background:#105acf;font:bold 2.3vw Arial;gap:.4vw}
+.row .music{background:#1ed760;color:#09180f;font:bold 1.95vw Arial;letter-spacing:-.09vw;gap:.4vw}
+.row .play{background:#303754;font-size:1.6vw;gap:.4vw}
+.row .vlc{background:#ff8829;font:bold 2.25vw Arial}
+.row svg{width:2.3vw;height:2.3vw}.row .quick svg{width:2vw;height:2vw}
+main.sub section{display:none}main.sub article{top:16vw}
+main.sub{background-image:linear-gradient(#11142b55,#101329ee 55%),url(dusk.svg)}
+.sub h2{font-size:3vw;margin-bottom:3vw}.sub p{font-size:1.8vw;max-width:65vw;line-height:1.6}
+.sub .row button{max-width:28vw}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+@media(max-aspect-ratio:1/1){main{height:auto;min-height:100vh;background-size:auto 65vw;background-position:center top;background-repeat:no-repeat}article,.sub article{position:relative!important;top:auto!important;margin-top:32vw}.row{flex-wrap:wrap;gap:3vw}.row button,.row .quick,.sub .row button{flex:auto;width:42vw;max-width:none;height:14vw;font-size:4vw}.row svg,.row .quick svg{width:5vw;height:5vw}nav{position:static;transform:none}nav button,aside button{font-size:3vw;height:10vw}h2,.sub h2,.sub p,#date{font-size:4vw}section{top:17vw}}
